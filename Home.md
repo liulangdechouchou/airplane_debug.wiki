@@ -19,8 +19,10 @@
 
    2）定义子类时，括号内必须指定父类的名称 
 如：
-`class Car():`
-`class ElectricCar(Car):`
+```
+class Car():
+class ElectricCar(Car):
+```
 
    3）使用特殊的函数super()，可以让子类调用父类的方法和属性。`super().__init__(xx，xxx)`就是调用并执行了父类的__init__()函数
 
